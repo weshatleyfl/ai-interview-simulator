@@ -1,0 +1,51 @@
+# AI Technical Interview Simulator Configuration
+# Copy this file to .env and fill in your actual API keys
+
+# Large Language Model Configuration
+LLM_TYPE=OPENAI_API
+LLM_URL=https://api.openai.com/v1
+LLM_NAME=gpt-4
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Alternative LLM Configuration Examples:
+# For Anthropic Claude:
+# LLM_TYPE=ANTHROPIC_API
+# ANTHROPIC_API_KEY=your_anthropic_api_key_here
+# LLM_NAME=claude-3-5-sonnet-20240620
+
+# For Hugging Face Models:
+# LLM_TYPE=HF_API
+# LLM_URL=https://api-inference.huggingface.co/models/meta-llama/Llama-3-70B-Instruct
+# HF_API_KEY=your_huggingface_api_key_here
+# LLM_NAME=meta-llama/Llama-3-70B-Instruct
+
+# Speech-to-Text Configuration
+STT_TYPE=OPENAI_API
+STT_URL=https://api.openai.com/v1
+STT_NAME=whisper-1
+
+# Alternative STT Configuration:
+# STT_TYPE=HF_API
+# STT_URL=https://api-inference.huggingface.co/models/openai/whisper-base
+# STT_NAME=openai/whisper-base
+
+# Text-to-Speech Configuration
+TTS_TYPE=OPENAI_API
+TTS_URL=https://api.openai.com/v1
+TTS_NAME=tts-1
+
+# Alternative TTS Configuration:
+# TTS_TYPE=HF_API
+# TTS_URL=https://api-inference.huggingface.co/models/facebook/mms-tts-eng
+# TTS_NAME=facebook/mms-tts-eng
+
+# Application Settings
+DEBUG=false
+SILENT=false
+DEMO_WORD_LIMIT=100
+
+# Optional: Local Model Configuration
+# For running models locally (e.g., with Ollama):
+# LLM_TYPE=OPENAI_API
+# LLM_URL=http://localhost:11434/v1
+# LLM_NAME=llama3.1:8b
